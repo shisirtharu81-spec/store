@@ -1,0 +1,562 @@
+{
+  "categories": [
+    {
+      "id": "ranks",
+      "name": "Ranks",
+      "description": "Unlock special perks and cosmetics!",
+      "active": true,
+      "displayOrder": 1,
+      "image": ""
+    },
+    {
+      "id": "keys",
+      "name": "Keys",
+      "description": "Open crates to win huge rewards.",
+      "active": true,
+      "displayOrder": 2,
+      "image": ""
+    }
+  ],
+  "products": [
+    {
+      "id": "vip-rank",
+      "name": "VIP Rank",
+      "description": "Permanent VIP rank globally.",
+      "categoryId": "ranks",
+      "image": "",
+      "price": 9.99,
+      "salePrice": 7.99,
+      "active": true,
+      "featured": true,
+      "displayOrder": 1,
+      "serverId": "survival"
+    },
+    {
+      "id": "mvp-rank",
+      "name": "MVP Rank",
+      "description": "Permanent MVP rank globally.",
+      "categoryId": "ranks",
+      "image": "",
+      "price": 19.99,
+      "salePrice": 14.99,
+      "active": true,
+      "featured": true,
+      "displayOrder": 2
+    }
+  ],
+  "pages": [],
+  "settings": {
+    "serverIp": "play.volexmc.net",
+    "logoUrl": ""
+  },
+  "users": [
+    {
+      "id": "admin1",
+      "username": "admin",
+      "password": "stharu@098",
+      "role": "admin"
+    }
+  ],
+  "statistics": [
+    {
+      "id": "online",
+      "title": "Online Players",
+      "value": "127",
+      "type": "api",
+      "enabled": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "total",
+      "title": "Total Players",
+      "value": "18,426",
+      "type": "database",
+      "enabled": true,
+      "displayOrder": 2
+    },
+    {
+      "id": "modes",
+      "title": "Game Modes",
+      "value": "6",
+      "type": "manual",
+      "enabled": true,
+      "displayOrder": 3
+    },
+    {
+      "id": "discord",
+      "title": "Discord Members",
+      "value": "2,481",
+      "type": "api",
+      "enabled": true,
+      "displayOrder": 4
+    }
+  ],
+  "siteSettings": {
+    "websiteName": "VOLEXMC",
+    "browserTitle": "VOLEXMC | Minecraft Network",
+    "faviconUrl": "",
+    "discordUrl": "https://discord.gg/volexmc",
+    "footerText": "© 2026 VOLEXMC. All rights reserved. Not affiliated with Mojang AB."
+  },
+  "models": [],
+  "heroSettings": {
+    "playerModelId": "",
+    "dragonModelId": "",
+    "mobModelId": "",
+    "crystalModelId": "",
+    "environmentModelId": "",
+    "playerSettings": {
+      "position": [
+        6,
+        -1,
+        0
+      ],
+      "rotation": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": 3,
+      "animationSpeed": 1,
+      "floatSpeed": 1,
+      "opacity": 1,
+      "glowIntensity": 0
+    },
+    "dragonSettings": {
+      "position": [
+        12,
+        6,
+        -10
+      ],
+      "rotation": [
+        0,
+        -0.7853981633974483,
+        0
+      ],
+      "scale": 2,
+      "animationSpeed": 1,
+      "floatSpeed": 1,
+      "opacity": 1,
+      "glowIntensity": 0
+    },
+    "mobSettings": {
+      "position": [
+        -8,
+        2,
+        -5
+      ],
+      "rotation": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": 1.5,
+      "animationSpeed": 1,
+      "floatSpeed": 1,
+      "opacity": 1,
+      "glowIntensity": 0
+    },
+    "crystalSettings": {
+      "position": [
+        4,
+        4,
+        -5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.5,
+      "animationSpeed": 1,
+      "floatSpeed": 1,
+      "opacity": 1,
+      "glowIntensity": 1
+    },
+    "environmentSettings": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "animationSpeed": 0,
+      "floatSpeed": 0,
+      "opacity": 1,
+      "glowIntensity": 0
+    }
+  },
+  "auditLogs": [
+    {
+      "id": "d3dd3da3-4198-43a6-b670-e9119f66d5d0",
+      "actor": "admin",
+      "action": "Create",
+      "target": "faqs",
+      "result": "Success",
+      "timestamp": "2026-08-08T07:38:52.841Z"
+    },
+    {
+      "id": "3f35d26f-74ed-40c6-baf3-d0cfd16920df",
+      "actor": "admin",
+      "action": "Edit",
+      "target": "Discord Settings",
+      "result": "Success",
+      "timestamp": "2026-08-08T07:12:21.900Z"
+    },
+    {
+      "id": "4db33007-b862-4753-b936-6e21d7d3f061",
+      "actor": "admin",
+      "action": "Edit",
+      "target": "products vip-rank",
+      "result": "Success",
+      "timestamp": "2026-08-08T06:51:49.822Z"
+    },
+    {
+      "id": "b52b2c9b-aee3-4762-80ad-4d70b370c60f",
+      "actor": "admin",
+      "action": "Edit",
+      "target": "Discord Settings",
+      "result": "Success",
+      "timestamp": "2026-08-08T06:51:32.919Z"
+    },
+    {
+      "id": "9489e81f-7869-40a1-9d2d-a01297a97ee5",
+      "actor": "admin",
+      "action": "Edit",
+      "target": "Discord Settings",
+      "result": "Success",
+      "timestamp": "2026-08-08T06:50:59.482Z"
+    },
+    {
+      "id": "a91f5541-0b31-4796-97c4-28453bb1feda",
+      "actor": "admin",
+      "action": "Change Password",
+      "target": "admin",
+      "result": "Success",
+      "timestamp": "2026-08-08T06:49:12.472Z"
+    }
+  ],
+  "discordSettings": {
+    "botToken": "",
+    "guildId": "1528390582949642431",
+    "inviteUrl": "https://discord.gg/3vnanpyng",
+    "enabled": true,
+    "ticketCategoryId": "1528390583725461561"
+  },
+  "minecraftSettings": {},
+  "staff": [],
+  "voteSites": [],
+  "ruleCategories": [
+    {
+      "id": "general",
+      "name": "General Server Rules",
+      "description": "Basic rules that apply everywhere",
+      "icon": "ShieldAlert",
+      "server": "global",
+      "enabled": true,
+      "displayOrder": 1,
+      "createdAt": "2026-08-08T06:21:59.400Z"
+    },
+    {
+      "id": "chat",
+      "name": "Chat & Communication",
+      "description": "Guidelines for speaking with others",
+      "icon": "MessageSquareWarning",
+      "server": "global",
+      "enabled": true,
+      "displayOrder": 2,
+      "createdAt": "2026-08-08T06:21:59.400Z"
+    },
+    {
+      "id": "gameplay",
+      "name": "Gameplay & Fair Play",
+      "description": "Rules regarding economy, exploiting and playing fairly",
+      "icon": "Coins",
+      "server": "global",
+      "enabled": true,
+      "displayOrder": 3,
+      "createdAt": "2026-08-08T06:21:59.400Z"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule1",
+      "title": "No Hacking or Cheating",
+      "description": "Using hacks, cheats, modified clients or unauthorized advantages is strictly prohibited.",
+      "categoryId": "general",
+      "server": "global",
+      "severity": "CRITICAL",
+      "punishment": "Permanent Ban",
+      "examples": "✓ Allowed: Optifine, Lunar Client, Minimaps without entity radar.\n✕ Not Allowed: X-Ray, Killaura, Auto-clickers.",
+      "enabled": true,
+      "displayOrder": 1,
+      "createdAt": "2026-08-08T06:21:59.400Z"
+    },
+    {
+      "id": "rule2",
+      "title": "Respect All Players",
+      "description": "Do not harass, bully, or discriminate against other players or staff.",
+      "categoryId": "general",
+      "server": "global",
+      "severity": "HIGH",
+      "punishment": "Mute / Temp Ban",
+      "examples": "✓ Allowed: Friendly banter.\n✕ Not Allowed: Hate speech, racism, homophobia.",
+      "enabled": true,
+      "displayOrder": 2,
+      "createdAt": "2026-08-08T06:21:59.400Z"
+    },
+    {
+      "id": "rule3",
+      "title": "No Chat Spamming",
+      "description": "Do not spam the chat, type in all caps excessively, or advertise other servers.",
+      "categoryId": "chat",
+      "server": "global",
+      "severity": "LOW",
+      "punishment": "Warning / Temp Mute",
+      "examples": "✕ Not Allowed: Sending the same message 5 times in a row.",
+      "enabled": true,
+      "displayOrder": 1,
+      "createdAt": "2026-08-08T06:21:59.400Z"
+    },
+    {
+      "id": "rule4",
+      "title": "No Bug Exploiting",
+      "description": "Exploiting bugs, glitches, or server mechanics for personal gain is prohibited.",
+      "categoryId": "gameplay",
+      "server": "global",
+      "severity": "HIGH",
+      "punishment": "Temp Ban / Account Reset",
+      "examples": "✓ Allowed: Standard mob farms.\n✕ Not Allowed: Item duplication glitches.",
+      "enabled": true,
+      "displayOrder": 1,
+      "createdAt": "2026-08-08T06:21:59.400Z"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the Server IP for Java and Bedrock Edition?",
+      "answer": "Java Edition IP: play.volex.indcvs.in\n\nBedrock Edition IP: play.volex.indcvs.in\n\nBedrock Port: 25587",
+      "id": "97484442-8d2a-46d2-b18a-fb1ade293202"
+    }
+  ],
+  "paymentMethods": [
+    {
+      "id": "fampay",
+      "name": "Fampay",
+      "country": "IN",
+      "currency": "INR",
+      "type": "qr",
+      "enabled": true,
+      "displayOrder": 1,
+      "accountIdentifier": "test@upi",
+      "qrImageUrl": "",
+      "instructions": "Scan the QR code with any UPI app to pay."
+    },
+    {
+      "id": "esewa",
+      "name": "eSewa",
+      "country": "NP",
+      "currency": "NPR",
+      "type": "qr",
+      "enabled": true,
+      "displayOrder": 1,
+      "accountIdentifier": "9841234567",
+      "instructions": "Send the exact amount to the eSewa ID."
+    }
+  ],
+  "servers": [
+    {
+      "id": "survival",
+      "name": "Survival",
+      "slug": "survival",
+      "host": "localhost",
+      "port": 25575,
+      "rconPassword": "",
+      "edition": "java",
+      "enabled": true,
+      "createdAt": "2026-08-08T06:21:59.400Z"
+    },
+    {
+      "id": "lifesteal",
+      "name": "Lifesteal",
+      "slug": "lifesteal",
+      "host": "localhost",
+      "port": 25576,
+      "rconPassword": "",
+      "edition": "java",
+      "enabled": true,
+      "createdAt": "2026-08-08T06:21:59.400Z"
+    }
+  ],
+  "payments": [],
+  "orders": [
+    {
+      "id": "13c6b919-1ced-420c-96f7-f9b747ff741a",
+      "orderNumber": "VOLEX-ORD-D4IMUJ",
+      "productId": "vip-rank",
+      "categoryId": "ranks",
+      "productName": "VIP Rank",
+      "serverId": "survival",
+      "minecraftCommands": [],
+      "customerName": "xd_suraj",
+      "minecraftUsername": "xd_suraj",
+      "country": "NP",
+      "amount": 1065.87,
+      "currency": "NPR",
+      "status": "PAYMENT_SUBMITTED",
+      "paymentMethod": "eSewa",
+      "paymentMethodId": "esewa",
+      "paymentReference": "VOLEX-ORD-D4IMUJ",
+      "createdAt": "2026-08-08T06:52:04.989Z",
+      "updatedAt": "2026-08-08T06:52:17.964Z",
+      "customerPaymentReference": "46585456",
+      "discordTicketId": "1535541146376474714",
+      "discord_ticket_channel_id": "1535541146376474714",
+      "discord_ticket_created_at": "2026-08-08T06:52:19.090Z"
+    },
+    {
+      "id": "9a45cfd0-7aed-4f7d-aeb8-71118fa9ce6c",
+      "orderNumber": "VOLEX-ORD-CKTP2Y",
+      "productId": "vip-rank",
+      "categoryId": "ranks",
+      "productName": "VIP Rank",
+      "serverId": "survival",
+      "minecraftCommands": [],
+      "customerName": "xd_suraj",
+      "minecraftUsername": "xd_suraj",
+      "country": "NP",
+      "amount": 1065.87,
+      "currency": "NPR",
+      "status": "PENDING_PAYMENT",
+      "paymentMethod": "eSewa",
+      "paymentMethodId": "esewa",
+      "paymentReference": "VOLEX-ORD-CKTP2Y",
+      "createdAt": "2026-08-08T06:53:15.035Z",
+      "updatedAt": "2026-08-08T06:53:15.035Z"
+    },
+    {
+      "id": "2480cf3e-fab2-496b-8e0d-106fca77b6a8",
+      "orderNumber": "VOLEX-ORD-A1T5BC",
+      "productId": "vip-rank",
+      "categoryId": "ranks",
+      "productName": "VIP Rank",
+      "serverId": "survival",
+      "minecraftCommands": [],
+      "customerName": "xd_suraj",
+      "minecraftUsername": "xd_suraj",
+      "country": "NP",
+      "amount": 1065.87,
+      "currency": "NPR",
+      "status": "PENDING_PAYMENT",
+      "paymentMethod": "eSewa",
+      "paymentMethodId": "esewa",
+      "paymentReference": "VOLEX-ORD-A1T5BC",
+      "createdAt": "2026-08-08T07:12:36.579Z",
+      "updatedAt": "2026-08-08T07:12:36.579Z"
+    },
+    {
+      "id": "4a9a1aec-d412-4735-9705-3a7f07cbc896",
+      "orderNumber": "VOLEX-ORD-OKOKLN",
+      "productId": "vip-rank",
+      "categoryId": "ranks",
+      "productName": "VIP Rank",
+      "serverId": "survival",
+      "minecraftCommands": [],
+      "customerName": "xd_suraj",
+      "minecraftUsername": "xd_suraj",
+      "country": "NP",
+      "amount": 1065.87,
+      "currency": "NPR",
+      "status": "PAYMENT_SUBMITTED",
+      "paymentMethod": "eSewa",
+      "paymentMethodId": "esewa",
+      "paymentReference": "VOLEX-ORD-OKOKLN",
+      "createdAt": "2026-08-08T07:16:03.954Z",
+      "updatedAt": "2026-08-08T07:16:11.165Z",
+      "customerPaymentReference": "4531624566524",
+      "discordTicketId": "1535547157556236389",
+      "discord_ticket_channel_id": "1535547157556236389",
+      "discord_ticket_created_at": "2026-08-08T07:16:12.534Z"
+    },
+    {
+      "id": "2cd1ab42-5c6e-460d-9cb3-21f7d12e1718",
+      "orderNumber": "VOLEX-ORD-R4INIK",
+      "productId": "vip-rank",
+      "categoryId": "ranks",
+      "productName": "VIP Rank",
+      "serverId": "survival",
+      "minecraftCommands": [],
+      "customerName": "xd_suraj",
+      "minecraftUsername": "xd_suraj",
+      "country": "NP",
+      "amount": 1065.87,
+      "currency": "NPR",
+      "status": "PENDING_PAYMENT",
+      "paymentMethod": "eSewa",
+      "paymentMethodId": "esewa",
+      "paymentReference": "VOLEX-ORD-R4INIK",
+      "createdAt": "2026-08-08T07:20:47.840Z",
+      "updatedAt": "2026-08-08T07:20:47.840Z"
+    },
+    {
+      "id": "3499dbf8-2b09-4f7c-afad-c66a85f1e717",
+      "orderNumber": "VOLEX-ORD-BBNGR3",
+      "productId": "vip-rank",
+      "categoryId": "ranks",
+      "productName": "VIP Rank",
+      "serverId": "survival",
+      "minecraftCommands": [],
+      "customerName": "xd_suraj",
+      "minecraftUsername": "xd_suraj",
+      "country": "NP",
+      "amount": 852.69,
+      "currency": "NPR",
+      "status": "PENDING_PAYMENT",
+      "paymentMethod": "eSewa",
+      "paymentMethodId": "esewa",
+      "paymentReference": "VOLEX-ORD-BBNGR3",
+      "createdAt": "2026-08-08T07:22:52.259Z",
+      "updatedAt": "2026-08-08T07:22:52.259Z"
+    },
+    {
+      "id": "41748380-db64-4745-8de8-292d0b6034d3",
+      "orderNumber": "VOLEX-ORD-6ITEAW",
+      "productId": "vip-rank",
+      "categoryId": "ranks",
+      "productName": "VIP Rank",
+      "serverId": "survival",
+      "minecraftCommands": [],
+      "customerName": "xd_suraj",
+      "minecraftUsername": "xd_suraj",
+      "country": "NP",
+      "amount": 1065.87,
+      "currency": "NPR",
+      "status": "PAYMENT_SUBMITTED",
+      "paymentMethod": "eSewa",
+      "paymentMethodId": "esewa",
+      "paymentReference": "VOLEX-ORD-6ITEAW",
+      "createdAt": "2026-08-08T07:31:09.143Z",
+      "updatedAt": "2026-08-08T07:31:16.715Z",
+      "customerPaymentReference": "65142665436",
+      "discordTicketId": "1535550955775467550",
+      "discord_ticket_channel_id": "1535550955775467550",
+      "discord_ticket_created_at": "2026-08-08T07:31:17.590Z"
+    }
+  ],
+  "coupons": [
+    {
+      "enabled": true,
+      "type": "PERCENTAGE",
+      "value": 20,
+      "code": "VOLEX20",
+      "id": "ea64b112-ddda-4e2b-acfa-ded0639d216b",
+      "createdAt": "2026-08-08T07:22:24.936Z"
+    }
+  ],
+  "announcements": []
+}
